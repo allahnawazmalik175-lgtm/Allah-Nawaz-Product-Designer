@@ -1,26 +1,62 @@
-# Allah Nawaz — UI/UX & Graphic Designer
+# Allah Nawaz — UI/UX & Product Designer
 
-Hi, I'm Allah Nawaz, a UI/UX and graphic designer based in Islamabad, Pakistan. For the last 3 years I've been designing mobile apps, websites and brand visuals — currently working as a UI/UX Designer at Prime Estimate (Islamabad), and taking on freelance projects since 2023.
+**I help B2B SaaS teams make complex products simple and clear.**
 
-## What I do
+UI/UX & Product Designer based in Islamabad, Pakistan — 3 years designing web and mobile products, currently at Prime Estimate, where I built the design system (60+ components) that the whole product runs on. Open to new projects, worldwide.
 
-- **Mobile app UI** — clean, easy-to-use app screens designed in Figma
-- **Websites & landing pages** — responsive designs that make it obvious what a business offers
-- **Design systems** — I built a Figma design system with 60+ components, so products stay consistent as they grow
-- **Brand visuals** — logos, social media posts and marketing graphics
+🌐 **Portfolio:** https://allahnawaz.framer.website/
 
-Tools I work with every day: Figma, Framer and Spline 3D.
+---
 
-## Selected work
+## Selected Work
 
-My full portfolio lives on Behance — case studies, app screens and website designs:
+**01 — VOLTIC · EV Companion App · 2026**
+Range and charge status at a glance — designed to WCAG AA from day one.
+[View case study](https://www.behance.net/gallery/259392453/VOLTIC-EV-Companion-App-UIUX-Design)
 
-- **Behance:** https://www.behance.net/allahnawaz175
-- **Fiverr:** https://www.fiverr.com/allahnawaz744
+**02 — SehatCare · Telehealth App · 2026**
+One app for the whole family's health — doctors, medicine and records together.
+[View case study](https://www.behance.net/gallery/259239895/SehatCare-Telehealth-Mobile-App-UIUX-Design)
 
-## Let's connect
+**03 — NovaPay · Fintech App · 2026**
+Sending money made simple — cards, transfers and spending stats in one place.
+[View case study](https://www.behance.net/gallery/259203937/NovaPay-Fintech-Mobile-App-UIUX-Design)
 
-- **LinkedIn:** https://www.linkedin.com/in/allah-nawaz-productdesigner
+More work: [Behance](https://www.behance.net/allahnawaz175) · [Figma portfolio](https://www.figma.com/design/vt3zmYnIUFYfTq9fQlvsng/Best)
+
+---
+
+## Services
+
+**01 — Product Design** · Web and mobile products designed end to end, from first sketch to final screen.
+**02 — Design Systems** · Component libraries and tokens that keep a product consistent and fast to build.
+**03 — UX Research** · User interviews and testing that show what people actually need.
+**04 — Wireframing & Prototyping** · Clickable prototypes that let you test the product before it is built.
+**05 — UX Audit & Redesign** · A clear review of your product with the fixes that matter most, in order.
+**06 — Developer Handoff** · Organised files, specs and support so developers build it exactly as designed.
+
+**Expertise:** B2B SaaS · Dashboards · Mobile Apps · Fintech · Telehealth · E-commerce · Landing Pages · Accessibility (WCAG)
+
+**How I work:** Discover → Define → Design → Deliver
+
+---
+
+## Tools I Work With
+
+Figma · Framer · CapCut · Claude · Google Flow · Canva · Spline · FigJam
+
+---
+
+## In Numbers
+
+**3+** years of experience · **60+** design system components · **40%** faster feature releases · **22%** conversion lift on redesigned funnel pages
+
+---
+
+## Let's Work Together
+
 - **Email:** allahnawazmalik175@gmail.com
-
-I'm open to UI/UX design roles and freelance projects — feel free to reach out.
+- **Phone / WhatsApp:** +92 305 5742436
+- **LinkedIn:** https://www.linkedin.com/in/allah-nawaz-productdesigner
+- **Behance:** https://www.behance.net/allahnawaz175
+- **Portfolio:** https://allahnawaz.framer.website/
