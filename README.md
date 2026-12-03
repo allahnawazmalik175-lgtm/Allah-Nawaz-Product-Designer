@@ -12,15 +12,15 @@ UI/UX & Product Designer based in Islamabad, Pakistan — 3 years designing web 
 
 **01 — VOLTIC · EV Companion App · 2026**
 Range and charge status at a glance — designed to WCAG AA from day one.
-[View case study](https://www.behance.net/gallery/259392453/VOLTIC-EV-Companion-App-UIUX-Design)
+[Read the case study](case-studies/VOLTIC.md) · [See it on Behance](https://www.behance.net/gallery/259392453/VOLTIC-EV-Companion-App-UIUX-Design)
 
 **02 — SehatCare · Telehealth App · 2026**
 One app for the whole family's health — doctors, medicine and records together.
-[View case study](https://www.behance.net/gallery/259239895/SehatCare-Telehealth-Mobile-App-UIUX-Design)
+[Read the case study](case-studies/SehatCare.md) · [See it on Behance](https://www.behance.net/gallery/259239895/SehatCare-Telehealth-Mobile-App-UIUX-Design)
 
 **03 — NovaPay · Fintech App · 2026**
 Sending money made simple — cards, transfers and spending stats in one place.
-[View case study](https://www.behance.net/gallery/259203937/NovaPay-Fintech-Mobile-App-UIUX-Design)
+[Read the case study](case-studies/NovaPay.md) · [See it on Behance](https://www.behance.net/gallery/259203937/NovaPay-Fintech-Mobile-App-UIUX-Design)
 
 More work: [Behance](https://www.behance.net/allahnawaz175) · [Figma portfolio](https://www.figma.com/design/vt3zmYnIUFYfTq9fQlvsng/Best)
 
